@@ -1,0 +1,11 @@
+student_id,laboratory_id,score,comment,status
+s001,lab_01,87.5,Первая попытка,accepted
+s001,lab_02,40,Не хватает тестов,rejected
+s001,lab_02,92,Исправлено,accepted
+s002,lab_01,60,,submitted
+s002,lab_01,87.5,Вторая попытка,accepted
+s003,lab_01,95,,accepted
+s004,lab_01,abc,,
+s004,lab_01,150,,
+s004,lab_09,50,,
+s005,lab_01,35,,rejected
